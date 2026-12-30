@@ -1,7 +1,8 @@
+import 'dotenv/config';
 import express from 'express';
 import pg from 'pg';
 
-const { DATABASE_URL, ADMIN_PASSWORD, PORT = 3000 } = process.env;
+const { DATABASE_URL, ADMIN_PASSWORD, PORT = 3001 } = process.env;
 if (!DATABASE_URL || !ADMIN_PASSWORD) throw new Error('Set DATABASE_URL and ADMIN_PASSWORD');
 
 const PASS_MARK = 50; // change to your school's pass mark
